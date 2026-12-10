@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Skivu 视频 Skill 目录索引",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "checkedOn",
+    "entries"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "checkedOn": {
+      "type": "string",
+      "format": "date"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "category",
+        "description",
+        "engines",
+        "tags",
+        "action",
+        "source",
+        "license"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+(/[a-z0-9_.-]+)?$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "enum": [
+            "prompt-packs",
+            "production-skills",
+            "template-libraries",
+            "lyrics-mv"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "engines": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "tags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "action": {
+          "const": "open-reference"
+        },
+        "source": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/githubSource"
+            },
+            {
+              "$ref": "#/$defs/websiteSource"
+            }
+          ]
+        },
+        "license": {
+          "$ref": "#/$defs/license"
+        }
+      }
+    },
+    "githubSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "url",
+        "repository",
+        "revision"
+      ],
+      "properties": {
+        "kind": {
+          "const": "github"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "repository": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        }
+      }
+    },
+    "websiteSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "url"
+      ],
+      "properties": {
+        "kind": {
+          "const": "website"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "spdx",
+        "scope",
+        "url"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "declared",
+            "mixed",
+            "upstream-terms",
+            "unverified"
+          ]
+        },
+        "spdx": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "scope": {
+          "enum": [
+            "repository",
+            "entry",
+            null
+          ]
+        },
+        "url": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "declared"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "spdx": {
+                "type": "string"
+              },
+              "scope": {
+                "enum": [
+                  "repository",
+                  "entry"
+                ]
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "spdx": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

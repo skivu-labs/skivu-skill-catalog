@@ -1,0 +1,1139 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-10",
+  "entries": [
+    {
+      "id": "joeseesun/opus-video-prompts",
+      "name": "Opus Video Prompts",
+      "category": "prompt-packs",
+      "description": "中文代码视频案例库，含 Remotion App 宣传片的提示词。",
+      "engines": [
+        "Remotion",
+        "Canvas",
+        "HyperFrames"
+      ],
+      "tags": [
+        "提示词",
+        "产品演示",
+        "中文"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/joeseesun/opus-video-prompts",
+        "repository": "joeseesun/opus-video-prompts",
+        "revision": "7977c807781d4ba7c235247b8899a72575a30d00"
+      },
+      "license": {
+        "status": "unverified",
+        "spdx": null,
+        "scope": null,
+        "url": null,
+        "note": "仓库公开展示第三方案例和提示词。单独核对原作者授权。"
+      }
+    },
+    {
+      "id": "leaddeopenlab/awesome-opus-5-5-video-prompts",
+      "name": "Awesome Opus 5.5 Video Prompts",
+      "category": "prompt-packs",
+      "description": "Remotion 专区列出产品发布片、网站转展示片和剪辑提示词，附原帖。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "提示词",
+        "产品演示",
+        "作品集"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/LeaddeOpenLab/awesome-opus-5-5-video-prompts/blob/main/data/categories/remotion.md",
+        "repository": "LeaddeOpenLab/awesome-opus-5-5-video-prompts",
+        "revision": "f2b2eb65720ba62aa4c99126855d1f0f6d21d7ae"
+      },
+      "license": {
+        "status": "unverified",
+        "spdx": null,
+        "scope": null,
+        "url": null,
+        "note": "专区为案例索引。单独核对原作者授权。"
+      }
+    },
+    {
+      "id": "thegreatola/motion-graphics-prompts",
+      "name": "Motion Graphics Prompts",
+      "category": "prompt-packs",
+      "description": "按画幅、时长、产品和目标选择可填写的产品视频提示词。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "提示词",
+        "产品演示",
+        "竖屏"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/thegreatola/motion-graphics-prompts",
+        "repository": "thegreatola/motion-graphics-prompts",
+        "revision": "7824a0f9d96976d16b0c41ea57dec7bfec360470"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/thegreatola/motion-graphics-prompts/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "quriosity-agent/remotion-prompts",
+      "name": "Remotion Prompts",
+      "category": "prompt-packs",
+      "description": "整理自 Remotion 官方画廊的双语案例，覆盖地图、图表和 3D 动效。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "提示词",
+        "数据可视化",
+        "中文"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/Quriosity-agent/remotion-prompts",
+        "repository": "Quriosity-agent/remotion-prompts",
+        "revision": "a457e4dd3a350516c625cd91c064513abdf7f514"
+      },
+      "license": {
+        "status": "unverified",
+        "spdx": null,
+        "scope": null,
+        "url": null,
+        "note": "优先查看画廊的原始案例。"
+      }
+    },
+    {
+      "id": "athemeroy/awesome-claude-5-5-videos",
+      "name": "Awesome Claude Videos",
+      "category": "prompt-packs",
+      "description": "带作者原帖的 Claude 视频案例，部分有提示词和制作成本数据。",
+      "engines": [
+        "Remotion",
+        "Three.js",
+        "Blender"
+      ],
+      "tags": [
+        "提示词",
+        "案例索引",
+        "多引擎"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/athemeroy/awesome-claude-5-5-videos",
+        "repository": "athemeroy/awesome-claude-5-5-videos",
+        "revision": "cf970396622ebe3e0338f5db5678c0614fc99a76"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "CC-BY-4.0",
+        "scope": "repository",
+        "url": "https://github.com/athemeroy/awesome-claude-5-5-videos/blob/main/LICENSE",
+        "note": "仓库许可与外链创作者素材的授权范围各自核对。"
+      }
+    },
+    {
+      "id": "openmontageinc/openmontage",
+      "name": "OpenMontage Prompt Gallery",
+      "category": "prompt-packs",
+      "description": "包含技术讲解、数据视频和路演的提示词与 Remotion 合成示例。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "提示词",
+        "讲解",
+        "数据可视化"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/OpenMontageInc/OpenMontage/blob/main/PROMPT_GALLERY.md",
+        "repository": "OpenMontageInc/OpenMontage",
+        "revision": "d56b9ab8d55af571f53b13f74257dd8e2929bc74"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "AGPL-3.0",
+        "scope": "repository",
+        "url": "https://github.com/OpenMontageInc/OpenMontage/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "per-simmons/launch-video-clone",
+      "name": "Launch Video Prompt Corpus",
+      "category": "prompt-packs",
+      "description": "发布片提示词研究资料，涉及分镜、节拍和对成片的复盘。",
+      "engines": [
+        "Remotion",
+        "HyperFrames"
+      ],
+      "tags": [
+        "提示词",
+        "产品演示"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/per-simmons/launch-video-clone/blob/main/references/corpus-prompts.md",
+        "repository": "per-simmons/launch-video-clone",
+        "revision": "7e97ac6488eb61ca4d25affe7fc1da7cfb80b376"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/per-simmons/launch-video-clone/blob/main/LICENSE",
+        "note": "涉及第三方原作与提示词，复用前核对原作者授权。"
+      }
+    },
+    {
+      "id": "phy041/claude-motion-playbook",
+      "name": "Claude Motion Playbook",
+      "category": "prompt-packs",
+      "description": "从公开视频提示词中归纳动效技巧，并附项目索引和制作笔记。",
+      "engines": [
+        "Remotion",
+        "HyperFrames",
+        "Three.js"
+      ],
+      "tags": [
+        "提示词",
+        "动效研究"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/PHY041/claude-motion-playbook",
+        "repository": "PHY041/claude-motion-playbook",
+        "revision": "2fd694cc6ef06089ad5b6e22144baf56e5dfbc46"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "CC-BY-4.0",
+        "scope": "repository",
+        "url": "https://github.com/PHY041/claude-motion-playbook/blob/main/LICENSE",
+        "note": "仓库许可与引用作品的权利各自核对。"
+      }
+    },
+    {
+      "id": "vincentwei1021/video-shotcraft",
+      "name": "Video Shotcraft",
+      "category": "production-skills",
+      "description": "产品宣传和应用演示 Skill，提供镜头配方和动效预览。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "产品演示",
+        "分镜",
+        "转场"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/Vincentwei1021/video-shotcraft",
+        "repository": "Vincentwei1021/video-shotcraft",
+        "revision": "24243efc76d8b73f5d21345f3bd077eb68ad7777"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "Apache-2.0",
+        "scope": "repository",
+        "url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/LICENSE",
+        "note": "代码与文档采用 Apache-2.0。部分声音素材另有许可和署名要求。"
+      }
+    },
+    {
+      "id": "haidrrrry/claude-remotion-skill",
+      "name": "Claude Remotion Skill",
+      "category": "production-skills",
+      "description": "带四个可运行示例的动效 Skill，覆盖产品宣传、个人介绍和节拍剪辑。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "产品演示",
+        "动效",
+        "可运行示例"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/haidrrrry/claude-remotion-skill",
+        "repository": "haidrrrry/claude-remotion-skill",
+        "revision": "f76b998b8835f4f5a89e2485b531497dffc0c407"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/haidrrrry/claude-remotion-skill/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "vincentwei1021/video-talkcraft",
+      "name": "Video Talkcraft",
+      "category": "production-skills",
+      "description": "旁白驱动的讲解片 Skill，包含逐词对齐、镜头运动和动效配方。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "讲解",
+        "旁白",
+        "分镜"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/Vincentwei1021/video-talkcraft",
+        "repository": "Vincentwei1021/video-talkcraft",
+        "revision": "9ec3cb4386f92bb46865c15c84be945f83afb42c"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "PolyForm-Noncommercial-1.0.0",
+        "scope": "repository",
+        "url": "https://github.com/Vincentwei1021/video-talkcraft/blob/main/LICENSE",
+        "note": "工具采用 PolyForm Noncommercial 1.0.0。商业使用工具需要取得作者授权。"
+      }
+    },
+    {
+      "id": "abubakrchan/product-launch-motion",
+      "name": "Product Launch Motion",
+      "category": "production-skills",
+      "description": "产品发布片的分镜、动效、音频与审片流程，可选 Remotion 等引擎。",
+      "engines": [
+        "Remotion",
+        "HyperFrames",
+        "GSAP"
+      ],
+      "tags": [
+        "产品演示",
+        "分镜",
+        "混音"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/AbubakrChan/product-launch-motion",
+        "repository": "AbubakrChan/product-launch-motion",
+        "revision": "edbfb105382f21507bad895d8b5f6e0faa67487c"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/AbubakrChan/product-launch-motion/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "wshuyi/remotion-video-skill",
+      "name": "Remotion Video Skill（wshuyi）",
+      "category": "production-skills",
+      "description": "有中文触发词和示例，涵盖教程、数据可视化和音乐可视化。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "中文",
+        "讲解",
+        "数据可视化"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/wshuyi/remotion-video-skill",
+        "repository": "wshuyi/remotion-video-skill",
+        "revision": "d16ebd9ca330d636cf82bfd33d48ae12df74fadd"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/wshuyi/remotion-video-skill/blob/main/README.md#license",
+        "note": "README 标注 MIT。"
+      }
+    },
+    {
+      "id": "dojocodinglabs/remotion-superpowers",
+      "name": "Remotion Superpowers",
+      "category": "production-skills",
+      "description": "包含逐词高亮、卡拉 OK 字幕、导入 SRT 等可组合 Skill。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "字幕",
+        "短视频"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/DojoCodingLabs/remotion-superpowers",
+        "repository": "DojoCodingLabs/remotion-superpowers",
+        "revision": "b784e09ad1d3e54c21db39878cacc72881edde7b"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "bozhoudev/video-skills-toolkit",
+      "name": "Video Skills Toolkit",
+      "category": "production-skills",
+      "description": "覆盖真人口播、手绘故事和音频转字幕。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "口播",
+        "字幕",
+        "故事"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/bozhouDev/video-skills-toolkit",
+        "repository": "bozhouDev/video-skills-toolkit",
+        "revision": "4766a164ced10ace6e5ef60d42db5bbfa6ed6284"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/bozhouDev/video-skills-toolkit/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "social-media-skills/remotion-shorts-skill",
+      "name": "Remotion Shorts Skill",
+      "category": "production-skills",
+      "description": "将文章、榜单、数据或更新日志变成竖屏动态文字短视频。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "竖屏",
+        "动态文字",
+        "短视频"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/social-media-skills/remotion-shorts-skill",
+        "repository": "social-media-skills/remotion-shorts-skill",
+        "revision": "6a09634c4f81cd011568543fac5960083714bfee"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/social-media-skills/remotion-shorts-skill/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "madhavsomani/animation-skills",
+      "name": "Animation Skills",
+      "category": "production-skills",
+      "description": "新闻问答、纸艺和像素风等视频 Skill，附分镜与起步工程。",
+      "engines": [
+        "Remotion",
+        "HyperFrames"
+      ],
+      "tags": [
+        "风格",
+        "分镜",
+        "短视频"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/madhavsomani/animation-skills",
+        "repository": "madhavsomani/animation-skills",
+        "revision": "d2b562dd4a0aa1a8cf7d6a35b6719318cf372c51"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/madhavsomani/animation-skills/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "mromidev/claude-animated-shorts",
+      "name": "Claude Animated Shorts",
+      "category": "production-skills",
+      "description": "带桥梁故事示例的竖屏卡通动画 Skill，使用代码制作角色和场景。",
+      "engines": [
+        "Remotion",
+        "Three.js"
+      ],
+      "tags": [
+        "竖屏",
+        "故事",
+        "卡通"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/mromidev/claude-animated-shorts",
+        "repository": "mromidev/claude-animated-shorts",
+        "revision": "e3b817b6afc6cd413466d43f11ba31209e034bbf"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/mromidev/claude-animated-shorts/blob/main/LICENSE",
+        "note": "代码和文档采用 MIT。参考画面仅供风格研究。"
+      }
+    },
+    {
+      "id": "marwanenoudouar10/motion-explainer",
+      "name": "Motion Explainer",
+      "category": "production-skills",
+      "description": "从资料和脚本制作动态图解、时间线和数据故事，带起步工程。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "讲解",
+        "数据可视化",
+        "字幕"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/Marwanenoudouar10/motion-explainer",
+        "repository": "Marwanenoudouar10/motion-explainer",
+        "revision": "b0ec17d4aab89ff1a812d64af6e4025d5670c0d1"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/Marwanenoudouar10/motion-explainer/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "newturn2017/make-awesome-video",
+      "name": "Make Awesome Video",
+      "category": "production-skills",
+      "description": "从参考片、备选分镜及静帧推进到发布片渲染。",
+      "engines": [
+        "Remotion",
+        "HyperFrames"
+      ],
+      "tags": [
+        "产品演示",
+        "分镜"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/NewTurn2017/make-awesome-video",
+        "repository": "NewTurn2017/make-awesome-video",
+        "revision": "f339689b5f8faccf3bc673c13119971eadfa3804"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/NewTurn2017/make-awesome-video/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "kj-aiml/product-launch-film",
+      "name": "Product Launch Film",
+      "category": "production-skills",
+      "description": "面向软件、CLI 和应用的发布片 Skill，附旁白、文案和构图示例。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "产品演示",
+        "分镜",
+        "旁白"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/KJ-AIML/product-launch-film",
+        "repository": "KJ-AIML/product-launch-film",
+        "revision": "57d0199104f5972db9fcc8574a49a6d2e5bae4d7"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/KJ-AIML/product-launch-film/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "timoteoaltobrando/ai-video-skill",
+      "name": "AI Video Skill",
+      "category": "production-skills",
+      "description": "以 Remotion 编排宣传、口播和讲解视频，可组合其他音视频工具。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "视频编辑",
+        "口播",
+        "多工具"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/TimoteoAltobrando/ai-video-skill",
+        "repository": "TimoteoAltobrando/ai-video-skill",
+        "revision": "c6ecf8a66829dd39f600172506bef8206513236a"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/TimoteoAltobrando/ai-video-skill/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "remotion-dev/skills",
+      "name": "Remotion 官方 Skills",
+      "category": "production-skills",
+      "description": "Remotion 项目的逐帧动画、字幕、素材与渲染指导。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "官方",
+        "实现指南"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/remotion-dev/skills",
+        "repository": "remotion-dev/skills",
+        "revision": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd"
+      },
+      "license": {
+        "status": "unverified",
+        "spdx": null,
+        "scope": null,
+        "url": null
+      }
+    },
+    {
+      "id": "ali-abassi/remotion-templates",
+      "name": "Remotion Templates",
+      "category": "template-libraries",
+      "description": "带可播放短预览、默认参数和制作配方的模板库。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "模板",
+        "动效",
+        "逐条预览"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/ali-abassi/remotion-templates",
+        "repository": "ali-abassi/remotion-templates",
+        "revision": "6430d423c417b360e598b64a852e7cc57ed9afbe"
+      },
+      "license": {
+        "status": "unverified",
+        "spdx": null,
+        "scope": null,
+        "url": null,
+        "note": "README 要求逐项确认第三方代码和素材来源。"
+      }
+    },
+    {
+      "id": "imjszhang/awesome-code-video",
+      "name": "Awesome Code Video",
+      "category": "template-libraries",
+      "description": "带来源和复用说明的多引擎代码视频模板、镜头配方和风格索引。",
+      "engines": [
+        "Remotion",
+        "HyperFrames",
+        "Manim",
+        "GSAP",
+        "Three.js"
+      ],
+      "tags": [
+        "模板",
+        "案例索引",
+        "多引擎"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/imjszhang/awesome-code-video",
+        "repository": "imjszhang/awesome-code-video",
+        "revision": "92a92c7776a49860edc86266dc16749a632309b5"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "CC0-1.0",
+        "scope": "repository",
+        "url": "https://github.com/imjszhang/awesome-code-video/blob/main/LICENSE",
+        "note": "目录许可与其链接的项目授权范围各自核对。"
+      }
+    },
+    {
+      "id": "remotion-dev/template-prompt-to-motion-graphics-saas",
+      "name": "Remotion Prompt to Motion Graphics",
+      "category": "template-libraries",
+      "description": "Remotion 官方起步工程，演示提示词、生成预览及渲染链路。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "官方",
+        "模板",
+        "文字转动效"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/remotion-dev/template-prompt-to-motion-graphics-saas",
+        "repository": "remotion-dev/template-prompt-to-motion-graphics-saas",
+        "revision": "7eaa00f49872d44be059f9678110d1ab47b86067"
+      },
+      "license": {
+        "status": "upstream-terms",
+        "spdx": null,
+        "scope": "entry",
+        "url": "https://github.com/remotion-dev/template-prompt-to-motion-graphics-saas/blob/main/README.md#license",
+        "note": "README 指向 Remotion 条款。"
+      }
+    },
+    {
+      "id": "govindusasanka/opus-motion-library",
+      "name": "Opus Motion Library",
+      "category": "template-libraries",
+      "description": "Remotion 动效组件库，含歌词逐词高亮、时间轴、转场和信息图组件。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "模板",
+        "歌词字幕",
+        "动效"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/GovinduSasanka/opus-motion-library",
+        "repository": "GovinduSasanka/opus-motion-library",
+        "revision": "7bde15aa904671fb0a1a06c2d88e7012dbab2069"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/GovinduSasanka/opus-motion-library/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "zexuanw958-svg/paper-collage-mv",
+      "name": "Paper Collage MV",
+      "category": "lyrics-mv",
+      "description": "中文剪纸风歌词 MV Skill，展示《把回忆拼好给你》的 56 秒案例。",
+      "engines": [
+        "Canvas 2D",
+        "Chrome"
+      ],
+      "tags": [
+        "歌词 MV",
+        "纸艺",
+        "同曲案例"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/zexuanw958-svg/paper-collage-mv",
+        "repository": "zexuanw958-svg/paper-collage-mv",
+        "revision": "951e1cfd795e0d34e221a3575b54f57e190a06f5"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/zexuanw958-svg/paper-collage-mv/blob/main/LICENSE",
+        "note": "代码许可与原曲、歌词和成片素材的权利各自核对。"
+      }
+    },
+    {
+      "id": "yongjip/song2mv",
+      "name": "song2mv",
+      "category": "lyrics-mv",
+      "description": "检测节拍并对齐逐词歌词，可输出 LRC、SRT 和 JSON，带实验性 Remotion 渲染。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "歌词 MV",
+        "节拍",
+        "歌词对齐"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/yongjip/song2mv",
+        "repository": "yongjip/song2mv",
+        "revision": "377ea68921a7c2b7a997c8018a1c98f6f4a6979a"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/yongjip/song2mv/blob/main/LICENSE",
+        "note": "仓库 MIT。Remotion 渲染环境单独适用 Remotion 条款。"
+      }
+    },
+    {
+      "id": "mcfake99/kizu",
+      "name": "Kizu",
+      "category": "lyrics-mv",
+      "description": "约 3 分 48 秒的叙事 MV 工程，可研究按节拍组织的镜头、歌词和切场。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "歌词 MV",
+        "叙事",
+        "节拍"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/Mcfake99/Kizu",
+        "repository": "Mcfake99/Kizu",
+        "revision": "f24d0bd13a68c7c8a3200eacf572e5ae00518013"
+      },
+      "license": {
+        "status": "unverified",
+        "spdx": null,
+        "scope": null,
+        "url": null,
+        "note": "查看代码案例时保留原作链接。"
+      }
+    },
+    {
+      "id": "hjfieohj/code-animation-films",
+      "name": "代码动画作品集",
+      "category": "lyrics-mv",
+      "description": "含《把回忆拼好给你：回忆存档》与《把回忆拼成路》的无声、可换歌工程。",
+      "engines": [
+        "SVG",
+        "Canvas"
+      ],
+      "tags": [
+        "歌词 MV",
+        "同曲案例",
+        "可编辑工程"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/hjfieohj/code-animation-films",
+        "repository": "hjfieohj/code-animation-films",
+        "revision": "6c98586f4a5e4227abe5a5dce2e052d4b771b130"
+      },
+      "license": {
+        "status": "mixed",
+        "spdx": null,
+        "scope": "repository",
+        "url": "https://github.com/hjfieohj/code-animation-films/blob/main/LICENSE.md",
+        "note": "各子项目、音乐、字体及第三方依赖按其对应条款核对。"
+      }
+    },
+    {
+      "id": "joker-chichi/claude-mv-skill",
+      "name": "Painted Animation",
+      "category": "lyrics-mv",
+      "description": "水彩手绘风歌词 MV Skill，含分镜、角色动画、音乐同步和卡拉 OK 字幕。",
+      "engines": [
+        "p5.js",
+        "Puppeteer",
+        "FFmpeg"
+      ],
+      "tags": [
+        "歌词 MV",
+        "水彩",
+        "分镜"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/Joker-chichi/claude-mv-skill/tree/main/skills/painted-animation",
+        "repository": "Joker-chichi/claude-mv-skill",
+        "revision": "2ccf0c6ad31f27bb67e4a81e045e912f0a7d3e23"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "entry",
+        "url": "https://github.com/Joker-chichi/claude-mv-skill/blob/main/skills/painted-animation/README.md#license",
+        "note": "该 Skill 的 README 标注 MIT。上游引擎及素材保留各自许可。"
+      }
+    },
+    {
+      "id": "ace-music/ace-step-1.5",
+      "name": "ACE-Step Simple MV",
+      "category": "lyrics-mv",
+      "description": "从音频与 LRC 或 JSON 生成波形动效和同步歌词视频。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "歌词 MV",
+        "波形",
+        "歌词字幕"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/.claude/skills/acestep-simplemv/SKILL.md",
+        "repository": "ACE-Music/ACE-Step-1.5",
+        "revision": "ca1e85fe9430179831e6bc6be790c332190a3866"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "dcmcand/dynamic-typography-videos",
+      "name": "Dynamic Typography Videos",
+      "category": "lyrics-mv",
+      "description": "使用词级时间戳生成动效字幕和卡拉 OK 视频，附多套排版预设。",
+      "engines": [
+        "Remotion",
+        "Whisper"
+      ],
+      "tags": [
+        "歌词 MV",
+        "动效字幕",
+        "歌词对齐"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/dcmcand/dynamic-typography-videos",
+        "repository": "dcmcand/dynamic-typography-videos",
+        "revision": "a641b238250e1bd4980fe76355305d338c9a847e"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "Apache-2.0",
+        "scope": "repository",
+        "url": "https://github.com/dcmcand/dynamic-typography-videos/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "aviz85/ai-music-video-maker",
+      "name": "AI Music Video Maker · Lyrics Overlay",
+      "category": "lyrics-mv",
+      "description": "Remotion 歌词叠加 Skill，覆盖逐词高亮、淡入、霓虹及打字机效果。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "歌词 MV",
+        "动效字幕"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/aviz85/ai-music-video-maker/blob/main/.claude/skills/lyrics-overlay/SKILL.md",
+        "repository": "aviz85/ai-music-video-maker",
+        "revision": "7444cf2e2dcf947e3a19b859dd227238344b4aa9"
+      },
+      "license": {
+        "status": "unverified",
+        "spdx": null,
+        "scope": null,
+        "url": null
+      }
+    },
+    {
+      "id": "wish-motion/skills",
+      "name": "Wish Motion · Music MV",
+      "category": "lyrics-mv",
+      "description": "涵盖歌曲解析、角色设计和分镜的代码 MV Skill，原 Win-Hao/music-mv。",
+      "engines": [],
+      "tags": [
+        "歌词 MV",
+        "分镜",
+        "风格"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/wish-motion/skills",
+        "repository": "wish-motion/skills",
+        "revision": "cb36ccb0b01bd2382f74c4fe08df06634f1c7ba3"
+      },
+      "license": {
+        "status": "declared",
+        "spdx": "MIT",
+        "scope": "repository",
+        "url": "https://github.com/wish-motion/skills/blob/main/LICENSE",
+        "note": "选择具体风格后再核对其引擎和素材许可。"
+      }
+    },
+    {
+      "id": "remotion-prompt-showcase",
+      "name": "Remotion 官方提示词画廊",
+      "category": "prompt-packs",
+      "description": "可以对照社区成片与提示词的官方画廊。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "官方",
+        "提示词",
+        "成片"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "website",
+        "url": "https://www.remotion.dev/prompts"
+      },
+      "license": {
+        "status": "unverified",
+        "spdx": null,
+        "scope": null,
+        "url": null
+      }
+    },
+    {
+      "id": "openfilm-paper-popup-mv",
+      "name": "《把回忆拼好给你》纸艺立体书版",
+      "category": "lyrics-mv",
+      "description": "约 3 分钟纸艺立体书 MV 的制作记录，包含分镜、逐帧渲染和歌词卡点。",
+      "engines": [
+        "p5.js",
+        "Puppeteer",
+        "FFmpeg"
+      ],
+      "tags": [
+        "同曲案例",
+        "歌词 MV",
+        "立体书"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "website",
+        "url": "https://openfilm.cc/zh/posts/paper-popup-mv-behind-the-scenes-zh/"
+      },
+      "license": {
+        "status": "unverified",
+        "spdx": null,
+        "scope": null,
+        "url": null
+      }
+    },
+    {
+      "id": "jackzhu-memory-mv",
+      "name": "《把回忆拼好给你》雪球版",
+      "category": "lyrics-mv",
+      "description": "作者作品页和 B 站成片入口，介绍用 Canvas 制作的 55 秒非商业二创。",
+      "engines": [
+        "Canvas"
+      ],
+      "tags": [
+        "同曲案例",
+        "歌词 MV",
+        "成片"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "website",
+        "url": "https://www.jackzhu.top/works/memory-mv/"
+      },
+      "license": {
+        "status": "unverified",
+        "spdx": null,
+        "scope": null,
+        "url": null
+      }
+    },
+    {
+      "id": "upgpts-memory-mv",
+      "name": "《把回忆拼好给你》拼图月亮版",
+      "category": "lyrics-mv",
+      "description": "约 59 秒高潮段的中文制作教程，示例包含分镜、代码逐帧渲染与歌词高亮。",
+      "engines": [
+        "p5.js",
+        "Chrome",
+        "FFmpeg"
+      ],
+      "tags": [
+        "同曲案例",
+        "歌词 MV",
+        "教程"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "website",
+        "url": "https://upgpts.com/tutorials/claude/claude-opus-5-5-music-video"
+      },
+      "license": {
+        "status": "unverified",
+        "spdx": null,
+        "scope": null,
+        "url": null
+      }
+    },
+    {
+      "id": "remotion-showcase",
+      "name": "Remotion 官方作品展",
+      "category": "template-libraries",
+      "description": "可观看用 Remotion 制作的产品演示、活动片和创作工具。",
+      "engines": [
+        "Remotion"
+      ],
+      "tags": [
+        "官方",
+        "案例索引",
+        "成片"
+      ],
+      "action": "open-reference",
+      "source": {
+        "kind": "website",
+        "url": "https://www.remotion.dev/showcase"
+      },
+      "license": {
+        "status": "unverified",
+        "spdx": null,
+        "scope": null,
+        "url": null
+      }
+    }
+  ]
+}
